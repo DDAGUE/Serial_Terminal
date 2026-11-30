@@ -52,3 +52,4 @@ release_build.bat
 released/ws_Series_Terminal_v1.exe
 released/ws_Series_Terminal_v2.exe
 ws_terminal_dark.ico
+__pycache__/ws_Series_Terminal_v1.*.pyc
